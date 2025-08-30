@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I’m Massey Beckham Akpor  
 
-<!--
-**MasseyAkpor/MasseyAkpor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT Student @ University of Cape Coast  
+🚀 Founder of NextGen Tech  
+📊 Aspiring Data Scientist | Interested in AI, Cybersecurity, Cloud Computing, Network Engineering, & Software Engineering
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills & Tools  
+- **Languages:** C++, SQL/MySQL(learning), Python (learning), HTML/CSS, JavaScript  
+- **Frameworks & Tools:** JavaFX, Git/GitHub, Figma  
+- **Areas of Interest:** Data Science, AI, Cybersecurity, Ethical Hacking, Cloud Computing  
+
+---
+
+## 🌱 Currently Learning  
+- Frontend Software Engineering 
+- Data Science with ALX (Expected Completion: 2026)  
+
+---
+
+## 📫 Connect With Me  
+- [LinkedIn](https://linkedin.com/in/beckham-massey)  
+- [Email](mailto:beckhammassey2003@gmail.com)  
+
+---
+⭐️ From [MasseyAkpor](https://github.com/MasseyAkpor)
